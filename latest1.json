@@ -1,12 +1,12 @@
 {
-  "version":"3.9.0.100",
-  "url":"https://github.com/machariabmw/POS_BackOffice_Update/releases/download/v3.8.3/Ray-MacBackOfficeSetup3.9.0.100.exe",
+  "version":"3.9.0.200",
+  "url":"https://github.com/machariabmw/POS_BackOffice_Update/releases/download/v3.8.3/Ray-MacBackOfficeSetup3.9.0.200.exe",
 
   "notes": [
     "Refactored Returns to Wallet",
     "Added the Invoicing Cost & Price Effects",
-    "Added the Sell with Returns",
-    "Added the Stock Capture at End of Day",
+    "Refactored Draft Invoices Processing",
+    "Refactored Purchases GRN Printing",
     "Added Stock Capture on Demand"
   ]
 }
