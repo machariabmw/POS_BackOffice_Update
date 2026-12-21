@@ -1,13 +1,12 @@
 {
-  "version":"3.9.0.400",
-  "url":"https://github.com/machariabmw/POS_BackOffice_Update/releases/download/v3.8.3/Ray-MacBackOfficeSetup3.9.0.400.exe",
+  "version":"3.9.0.600",
+  "url":"https://github.com/machariabmw/POS_BackOffice_Update/releases/download/v3.8.3/Ray-MacBackOfficeSetup3.9.0.600.exe",
 
   "notes": [
-    "Refactored the Loyalty History Window",
-    "Refactored Returns to Wallet",
-    "Added the Invoicing Cost & Price Effects",
-    "Refactored Draft Invoices Processing",
-    "Refactored Purchases GRN Printing",
-    "Added Stock Capture on Demand"
+    "Introduced Supplier Item(s) Intelligence",
+    "Added Pop-Up For Finish/Continue After Paying Supplier Invoice",
+    "Refactored The Creditor(s) Outstanding Bal Value",
+    "Refactored The Debtor(s) Outstanding Debt Value",
+    "Allowed Consumption of Zero Stock Products"
   ]
 }
